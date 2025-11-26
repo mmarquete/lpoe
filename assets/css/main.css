@@ -582,7 +582,7 @@ h6 {
   right: 15px;
   bottom: -15px;
   z-index: 99999;
-  background-color: var(--accent-color);
+  background-color: #008080ff;
   width: 44px;
   height: 44px;
   border-radius: 50px;
@@ -596,7 +596,7 @@ h6 {
 }
 
 .scroll-top:hover {
-  background-color: color-mix(in srgb, var(--accent-color), transparent 20%);
+  background-color: color-mix(in srgb, #008080ff, transparent 20%);
   color: var(--contrast-color);
 }
 
@@ -1000,7 +1000,7 @@ section,
 }
 
 .about .feature-list li i {
-  color: var(--accent-color);
+  color: #008080ff;
   font-size: 1.25rem;
 }
 
@@ -1017,7 +1017,7 @@ section,
 }
 
 .about .profile .profile-position {
-  color: var(--accent-color);
+  color: #008080ff;
   margin: 0;
   font-size: 0.875rem;
 }
@@ -1030,7 +1030,7 @@ section,
 }
 
 .about .contact-info i {
-  color: var(--accent-color);
+  color: #008080ff;
   font-size: 1.5rem;
 }
 
@@ -1094,7 +1094,7 @@ section,
   position: absolute;
   bottom: 5%;
   right: 5%;
-  background-color: var(--accent-color);
+  background-color: #008080ff;
   color: var(--contrast-color);
   padding: 1.5rem;
   border-radius: 0.5rem;
